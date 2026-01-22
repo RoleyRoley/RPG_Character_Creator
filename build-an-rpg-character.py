@@ -1,8 +1,11 @@
 
+# RPG Character Builder
 
+# Symbols
 full_dot = '●' 
 empty_dot = '○'
 
+# Function that builds an RPG character sheet based on the given parameters.
 def create_character(name, STR, INT, CHA):
 
     if not isinstance(name, str):
@@ -29,11 +32,7 @@ def create_character(name, STR, INT, CHA):
     if STR + INT + CHA != 7:
         return "The character should start with 7 points" 
     
-    
-    
-    
-
-
+    # Constructing the character sheet format
     return (
         f"{name}\n"
         f"STR {full_dot * STR}{empty_dot * (10 - STR)}\n"
@@ -41,6 +40,7 @@ def create_character(name, STR, INT, CHA):
         f"CHA {full_dot * CHA}{empty_dot * (10 - CHA)}"
     )
     
+# Example usage
 print(create_character('ren', 4, 2, 1))
 
 
